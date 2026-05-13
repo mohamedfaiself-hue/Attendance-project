@@ -1,0 +1,68 @@
+/* 🌈 Background Gradient */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #cbd1d0, #9face6);
+}
+
+/* 🧾 Card Design */
+.card {
+    border-radius: 15px;
+    border: none;
+    transition: 0.3s ease-in-out;
+}
+
+/* ✨ Hover Effect */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* 📊 Dashboard Cards Colors */
+#totalStudents {
+    color: #0d6efd;
+}
+
+#totalBoys {
+    color: #198754;
+}
+
+#totalGirls {
+    color: #d63384;
+}
+
+#totalPresent {
+    color: #fd7e14;
+}
+
+/* 🔘 Button Styling */
+.btn-primary {
+    background: linear-gradient(45deg, #4e73df, #224abe);
+    border: none;
+}
+
+.btn-success {
+    background: linear-gradient(45deg, #1cc88a, #13855c);
+    border: none;
+}
+
+.btn-warning {
+    background: linear-gradient(45deg, #f6c23e, #dda20a);
+    border: none;
+}
+
+.btn-danger {
+    background: linear-gradient(45deg, #e74a3b, #be2617);
+    border: none;
+}
+
+/* 🔍 Search Box */
+#search {
+    border-radius: 10px;
+    padding: 10px;
+}
+
+/* 👤 Student Cards */
+.student-card {
+    border-radius: 15px;
+    background: white;
+}
